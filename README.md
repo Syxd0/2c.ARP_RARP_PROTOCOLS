@@ -17,8 +17,8 @@ stored.
 5. Map the IP address with its MAC address and return the MAC address to client.
 P
 ## PROGRAM - ARP
-developed by : Shanmuga priya K
-register no: 212225040401
+developed by : Syed Najmuddin M R
+register no: 212225040456
 # server.py
 ```
 import socket
